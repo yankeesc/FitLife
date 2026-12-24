@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="title.portfolio">Портфолио авторов — FitLife</title>
+  <meta name="description" content="Портфолио авторов проекта FitLife: образование, навыки, вклад в разработку и достижения студенток 1 курса Университета Нархоз.">
+  <meta name="theme-color" content="#0f766e">
+  <meta property="og:title" content="Портфолио авторов — FitLife">
+  <meta property="og:description" content="Команда проекта FitLife: Қанат Аймен Айдосқызы и Сейтжан Қарақат Нұржанқызы.">
+  <meta property="og:type" content="profile">
+  <meta property="og:image" content="assets/images/hero-fitness.svg">
+
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/theme-init.js"></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main" data-i18n="a11y.skip">Перейти к основному содержанию</a>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a class="logo" href="index.html">
+        <svg class="logo__mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <rect width="40" height="40" rx="12" fill="#0f766e"/>
+          <path d="M8 21h6l3-7 5 14 3.5-9 2.5 2H32" stroke="#ffffff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span>Fit<b>Life</b> <small class="logo__text-full muted" data-i18n="brand.tag">Здоровье и фитнес</small></span>
+      </a>
+
+      <nav class="nav" id="site-nav" aria-label="Основная навигация" data-i18n-aria-label="a11y.nav">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="index.html" data-i18n="nav.home">Главная</a></li>
+          <li><a class="nav__link" href="about.html" data-i18n="nav.about">О проекте</a></li>
+          <li><a class="nav__link" href="tracker.html" data-i18n="nav.tracker">Трекер</a></li>
+          <li><a class="nav__link" href="assistant.html" data-i18n="nav.assistant">AI-ассистент</a></li>
+          <li><a class="nav__link" href="portfolio.html" data-i18n="nav.portfolio">Портфолио</a></li>
+          <li><a class="nav__link" href="contact.html" data-i18n="nav.contact">Контакты</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__tools">
+        <div class="lang-switch" role="group" aria-label="Выбор языка" data-i18n-aria-label="a11y.langSwitch">
+          <button type="button" data-lang="kz" aria-pressed="false">KZ</button>
+          <button type="button" data-lang="ru" aria-pressed="true">RU</button>
+          <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <button type="button" class="icon-btn theme-toggle" aria-label="Переключить светлую или тёмную тему" data-i18n-aria-label="a11y.themeToggle" data-i18n-title="a11y.themeToggle">
+          <span class="icon-moon" aria-hidden="true">🌙</span>
+          <span class="icon-sun" aria-hidden="true">☀️</span>
+        </button>
+        <button type="button" class="icon-btn burger" aria-controls="site-nav" aria-expanded="false" aria-label="Открыть или закрыть меню" data-i18n-aria-label="a11y.menu">
+          <span class="burger__lines" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow" data-i18n="port.hero.eye">Команда проекта</span>
+        <h1 data-i18n="port.hero.title">Портфолио авторов и вклад в проект</h1>
+        <p data-i18n="port.hero.sub">Образование, навыки, распределение задач и достижения студенток 1 курса НАО «Университет Нархоз».</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="grid grid--2" id="authors-grid">
+          <noscript>
+            <article class="card">
+              <h3>Қанат Аймен Айдосқызы</h3>
+              <p>«Нархоз университеті» КЕАҚ, Мейрамхана және мейманхана ісі, 1 курс.</p>
+            </article>
+            <article class="card">
+              <h3>Сейтжан Қарақат Нұржанқызы</h3>
+              <p>«Нархоз университеті» КЕАҚ, Мейрамхана және мейманхана ісі, 1 курс.</p>
+            </article>
+          </noscript>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt reveal">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow" data-i18n="port.tech.eye">Технологии и процесс</span>
+          <h2 data-i18n="port.tech.title">Стек проекта и этапы разработки</h2>
+        </div>
+
+        <div class="card">
+          <ol class="timeline">
+            <li>
+              <h3 data-i18n="port.step1.t">Исследование темы и проектирование структуры</h3>
+              <p class="muted" style="margin:0;" data-i18n="port.step1.d">Анализ официальных публикаций ВОЗ (2020, 2024), составление карты сайта из 6 страниц и единой дизайн-системы.</p>
+            </li>
+            <li>
+              <h3 data-i18n="port.step2.t">Семантическая вёрстка и доступность (WCAG AA)</h3>
+              <p class="muted" style="margin:0;" data-i18n="port.step2.d">Чистый HTML5 и CSS-переменные без фреймворков, контрастная бирюзовая палитра, светлая/тёмная темы и мобильное бургер-меню.</p>
+            </li>
+            <li>
+              <h3 data-i18n="port.step3.t">Разработка интерактивных инструментов и AI-модулей</h3>
+              <p class="muted" style="margin:0;" data-i18n="port.step3.d">Калькулятор ИМТ и калорий, динамическая таблица в localStorage с CSV-экспортом, AI-агент на 7 дней с Canvas-графиком и чат-бот.</p>
+            </li>
+            <li>
+              <h3 data-i18n="port.step4.t">Мультимедиа и интеграция внешних сервисов</h3>
+              <p class="muted" style="margin:0;" data-i18n="port.step4.d">Галерея с lightbox, видео- и аудиоплееры без автозапуска, карта Google Maps и генератор QR-кода.</p>
+            </li>
+            <li>
+              <h3 data-i18n="port.step5.t">Тестирование, трёхъязычность и публикация</h3>
+              <p class="muted" style="margin:0;" data-i18n="port.step5.d">Полный перевод интерфейса на KZ / RU / EN, PWA-манифест и подготовка к выкладке на GitHub Pages / Netlify / Vercel.</p>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <h3>FitLife</h3>
+          <p class="muted small" data-i18n="footer.desc">FitLife — цифровой ассистент по здоровью и фитнесу: трекер тренировок, калькулятор ИМТ, AI-агент и чат-бот.</p>
+          <p class="small">
+            <strong data-i18n="footer.authorsLabel">Авторы:</strong>
+            <span data-i18n="footer.authorsNames">Қанат Аймен Айдосқызы, Сейтжан Қарақат Нұржанқызы</span><br>
+            <span data-i18n="footer.subject">Предмет: АКТ («Информационно-коммуникационные технологии»)</span><br>
+            <span data-i18n="footer.uni">Вуз: «Нархоз университеті» КЕАҚ</span><br>
+            <span data-i18n="footer.spec">Специальность: Мейрамхана және мейманхана ісі</span>
+          </p>
+        </div>
+
+        <div>
+          <h3 data-i18n="footer.navTitle">Разделы сайта</h3>
+          <ul>
+            <li><a href="index.html" data-i18n="nav.home">Главная</a></li>
+            <li><a href="about.html" data-i18n="nav.about">О проекте</a></li>
+            <li><a href="tracker.html" data-i18n="nav.tracker">Трекер</a></li>
+            <li><a href="assistant.html" data-i18n="nav.assistant">AI-ассистент</a></li>
+            <li><a href="portfolio.html" data-i18n="nav.portfolio">Портфолио</a></li>
+            <li><a href="contact.html" data-i18n="nav.contact">Контакты</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 data-i18n="footer.linksTitle">Контакты и ресурсы</h3>
+          <ul>
+            <li>✉️ <a href="mailto:jonydeps3@gmail.com" data-config-href="email" data-config-text="email">jonydeps3@gmail.com</a></li>
+            <li>🌐 <a href="https://www.who.int/news-room/fact-sheets/detail/physical-activity" target="_blank" rel="noopener noreferrer" data-i18n="footer.whoLink">ВОЗ — рекомендации по физической активности</a></li>
+            <li>📄 <a href="https://sites.google.com/view/fitlife-narxoz-2026" target="_blank" rel="noopener noreferrer" data-config-href="sites" data-i18n="footer.sitesLink">Google Sites проекта</a></li>
+            <li>✈️ <a href="https://t.me/Fitlifeqwbot" target="_blank" rel="noopener noreferrer" data-config-href="telegram" data-i18n="footer.tgLink">Telegram-бот FitLife</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <span data-i18n="footer.copy">© 2026 FitLife — Қанат Аймен Айдосқызы, Сейтжан Қарақат Нұржанқызы.</span>
+        <span data-i18n="footer.disclaimer">Информация на сайте носит общий характер и не заменяет консультацию врача.</span>
+        <a class="btn btn--ghost btn--sm" href="#top" data-i18n="footer.backTop">Наверх ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" class="to-top" aria-label="Наверх" data-i18n-aria-label="a11y.toTop" data-i18n-title="a11y.toTop">↑</button>
+
+  <script src="js/config.js" defer></script>
+  <script src="js/i18n.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/portfolio.js" defer></script>
+</body>
+</html>

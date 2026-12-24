@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="title.assistant">AI-ассистент, чат-бот и Telegram — FitLife</title>
+  <meta name="description" content="AI-агент анализа активности за 7 дней с графиком на Canvas, тематический чат-бот по фитнесу и окно Telegram-бота.">
+  <meta name="theme-color" content="#0f766e">
+  <meta property="og:title" content="AI-ассистент, чат-бот и Telegram — FitLife">
+  <meta property="og:description" content="AI-агент недельной активности, фитнес чат-бот и интерактивное окно Telegram-бота.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/images/hero-fitness.svg">
+
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/theme-init.js"></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main" data-i18n="a11y.skip">Перейти к основному содержанию</a>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a class="logo" href="index.html">
+        <svg class="logo__mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <rect width="40" height="40" rx="12" fill="#0f766e"/>
+          <path d="M8 21h6l3-7 5 14 3.5-9 2.5 2H32" stroke="#ffffff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span>Fit<b>Life</b> <small class="logo__text-full muted" data-i18n="brand.tag">Здоровье и фитнес</small></span>
+      </a>
+
+      <nav class="nav" id="site-nav" aria-label="Основная навигация" data-i18n-aria-label="a11y.nav">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="index.html" data-i18n="nav.home">Главная</a></li>
+          <li><a class="nav__link" href="about.html" data-i18n="nav.about">О проекте</a></li>
+          <li><a class="nav__link" href="tracker.html" data-i18n="nav.tracker">Трекер</a></li>
+          <li><a class="nav__link" href="assistant.html" data-i18n="nav.assistant">AI-ассистент</a></li>
+          <li><a class="nav__link" href="portfolio.html" data-i18n="nav.portfolio">Портфолио</a></li>
+          <li><a class="nav__link" href="contact.html" data-i18n="nav.contact">Контакты</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__tools">
+        <div class="lang-switch" role="group" aria-label="Выбор языка" data-i18n-aria-label="a11y.langSwitch">
+          <button type="button" data-lang="kz" aria-pressed="false">KZ</button>
+          <button type="button" data-lang="ru" aria-pressed="true">RU</button>
+          <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <button type="button" class="icon-btn theme-toggle" aria-label="Переключить светлую или тёмную тему" data-i18n-aria-label="a11y.themeToggle" data-i18n-title="a11y.themeToggle">
+          <span class="icon-moon" aria-hidden="true">🌙</span>
+          <span class="icon-sun" aria-hidden="true">☀️</span>
+        </button>
+        <button type="button" class="icon-btn burger" aria-controls="site-nav" aria-expanded="false" aria-label="Открыть или закрыть меню" data-i18n-aria-label="a11y.menu">
+          <span class="burger__lines" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow" data-i18n="ast.hero.eye">Интеллектуальные модули</span>
+        <h1 data-i18n="ast.hero.title">AI-агент, фитнес чат-бот и Telegram-бот</h1>
+        <p data-i18n="ast.hero.sub">AI-агент для анализа недельных показателей и помощник по общим вопросам физической активности.</p>
+      </div>
+    </section>
+
+    <section class="section" id="agent">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow" data-i18n="agent.eye">Модуль 1 • Аналитический AI-агент</span>
+          <h2 data-i18n="agent.title">AI-агент анализа активности за 7 дней</h2>
+          <p data-i18n="agent.desc">Введите показатели за неделю (шаги, минуты тренировок, часы сна и литры воды). Агент посчитает средние значения, определит лучший и худший день, построит график и выдаст рекомендации.</p>
+        </div>
+
+        <div class="notice" style="margin-bottom: 24px;">
+          <span class="notice__icon" aria-hidden="true">ℹ️</span>
+          <span data-i18n="agent.notice">Данные условные (вымышленные): анализ носит ознакомительный характер и не является медицинской рекомендацией.</span>
+        </div>
+
+        <div class="agent-grid">
+          <form class="card" id="agent-form" novalidate>
+            <div class="data-table-wrap">
+              <table class="data-table agent-table">
+                <thead>
+                  <tr>
+                    <th scope="col" data-i18n="agent.dayCol">День</th>
+                    <th scope="col" data-i18n="agent.m.steps">Шаги</th>
+                    <th scope="col" data-i18n="agent.m.minutes">Тренировки (мин)</th>
+                    <th scope="col" data-i18n="agent.m.sleep">Сон (ч)</th>
+                    <th scope="col" data-i18n="agent.m.water">Вода (л)</th>
+                  </tr>
+                </thead>
+                <tbody id="agent-body"></tbody>
+              </table>
+            </div>
+
+            <div class="notice notice--error" id="agent-error" hidden style="margin-top: 14px;">
+              <span class="notice__icon" aria-hidden="true">❗</span>
+              <span data-i18n="agent.err">Проверьте выделенные ячейки: укажите неотрицательные числа в допустимых пределах.</span>
+            </div>
+
+            <div class="btn-row" style="margin-top: 18px;">
+              <button type="submit" class="btn btn--primary" data-i18n="agent.runBtn">Запустить AI-агента</button>
+              <button type="button" class="btn btn--outline" id="agent-sample" data-i18n="agent.sampleBtn">Заполнить примером</button>
+              <button type="button" class="btn btn--ghost" id="agent-random" data-i18n="agent.randomBtn">Случайная неделя</button>
+              <button type="button" class="btn btn--ghost" id="agent-clear" data-i18n="agent.clearBtn">Очистить</button>
+            </div>
+          </form>
+
+          <div class="card" id="agent-output" hidden aria-live="polite">
+            <h3 data-i18n="agent.outTitle">Отчёт AI-агента</h3>
+            <ul class="agent-log" id="agent-log"></ul>
+
+            <div id="agent-results" hidden>
+              <div class="kpis" id="agent-kpis"></div>
+
+              <p style="margin-bottom: 6px;"><strong id="agent-best"></strong></p>
+              <p style="margin-bottom: 18px;"><strong id="agent-worst"></strong></p>
+
+              <div class="field" style="margin-bottom: 12px;">
+                <label for="chart-metric" data-i18n="agent.chartLbl">Показатель на графике:</label>
+                <select class="select" id="chart-metric">
+                  <option value="steps" data-i18n="agent.m.steps">Шаги</option>
+                  <option value="minutes" data-i18n="agent.m.minutes">Тренировки (мин)</option>
+                  <option value="sleep" data-i18n="agent.m.sleep">Сон (ч)</option>
+                  <option value="water" data-i18n="agent.m.water">Вода (л)</option>
+                </select>
+              </div>
+              <div class="chart-wrap">
+                <canvas id="agent-chart" role="img" aria-label="График активности за 7 дней"></canvas>
+              </div>
+
+              <h3 style="margin-top: 22px;" data-i18n="agent.recsTitle">Текстовые рекомендации агента</h3>
+              <ul class="recs" id="agent-recs"></ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt reveal" id="chatbot">
+      <div class="container">
+        <div class="grid grid--2" style="align-items: start;">
+          <div>
+            <span class="eyebrow" data-i18n="chat.eye">Модуль 2 • Диалоговый помощник</span>
+            <h2 data-i18n="chat.title">AI-чат-бот по фитнесу</h2>
+
+            <div class="notice" style="margin-bottom: 16px;">
+              <span class="notice__icon" aria-hidden="true">💬</span>
+              <span data-i18n="chat.notice">Чат-бот работает на словаре ключевых слов (симуляция, не настоящий ИИ). Даёт только общую информацию; по вопросам здоровья обращайтесь к врачу.</span>
+            </div>
+
+            <div class="card chat">
+              <div class="chat__head">
+                <div class="chat__avatar" aria-hidden="true">AI</div>
+                <div>
+                  <div class="chat__title">
+                    <span data-i18n="chat.botName">FitLife Assistant</span>
+                    <span class="badge" style="margin-left:6px;" data-i18n="chat.simBadge">Симуляция, не настоящий ИИ</span>
+                  </div>
+                  <div class="chat__status" id="chat-status" data-i18n="chat.online">Словарь ключевых слов • онлайн</div>
+                </div>
+                <button type="button" class="btn btn--ghost btn--sm" id="chat-clear" style="margin-left:auto;" data-i18n="chat.clear">Очистить историю</button>
+              </div>
+
+              <div class="chat__messages" id="chat-messages" aria-live="polite"></div>
+
+              <div class="chat__quick">
+                <button type="button" class="chip" data-quick data-i18n="chat.q1">Сколько минут активности рекомендует ВОЗ?</button>
+                <button type="button" class="chip" data-quick data-i18n="chat.q2">Как начать бегать новичку?</button>
+                <button type="button" class="chip" data-quick data-i18n="chat.q3">Как правильно делать разминку?</button>
+                <button type="button" class="chip" data-quick data-i18n="chat.q4">Пример домашней тренировки без инвентаря</button>
+                <button type="button" class="chip" data-quick data-i18n="chat.q5">Как не терять мотивацию?</button>
+                <button type="button" class="chip" data-quick data-i18n="chat.q6">Болит колено, какие таблетки выпить?</button>
+              </div>
+
+              <form class="chat__form" id="chat-form">
+                <label class="visually-hidden" for="chat-input" data-i18n="chat.inputLbl">Ваше сообщение</label>
+                <input class="input" type="text" id="chat-input" maxlength="500" placeholder="Задайте вопрос (например: как сделать разминку?)..." data-i18n-placeholder="chat.inputPh" required>
+                <button type="submit" class="btn btn--primary" data-i18n="chat.send">Отправить</button>
+              </form>
+            </div>
+          </div>
+
+          <div id="telegram">
+            <span class="eyebrow" data-i18n="tg.eye">Модуль 3 • Интеграция с мессенджером</span>
+            <h2 data-i18n="tg.title">Окно Telegram-бота FitLife</h2>
+            <p class="muted" data-i18n="tg.desc">Интерактивное превью команд бота прямо на сайте и кнопка перехода в Telegram.</p>
+
+            <div class="tg">
+              <div class="tg__head">
+                <div class="tg__avatar" aria-hidden="true">FL</div>
+                <div>
+                  <div class="tg__name">FitLife Bot <small data-config-text="telegramName">@Fitlifeqwbot</small></div>
+                  <div class="tg__sub" data-i18n="tg.sub">бот • фитнес-напоминания</div>
+                </div>
+              </div>
+
+              <div class="tg__body" id="tg-body" aria-live="polite"></div>
+
+              <div class="tg__cmds">
+                <button type="button" data-tg-cmd="/start">/start</button>
+                <button type="button" data-tg-cmd="/tip">/tip</button>
+                <button type="button" data-tg-cmd="/goal">/goal</button>
+                <button type="button" data-tg-cmd="/help">/help</button>
+              </div>
+
+              <div class="tg__foot">
+                <a class="btn tg__btn" href="https://t.me/Fitlifeqwbot" target="_blank" rel="noopener noreferrer" data-config-href="telegram" data-i18n="tg.openBtn">Открыть бота в Telegram ↗</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <h3>FitLife</h3>
+          <p class="muted small" data-i18n="footer.desc">FitLife — цифровой ассистент по здоровью и фитнесу: трекер тренировок, калькулятор ИМТ, AI-агент и чат-бот.</p>
+          <p class="small">
+            <strong data-i18n="footer.authorsLabel">Авторы:</strong>
+            <span data-i18n="footer.authorsNames">Қанат Аймен Айдосқызы, Сейтжан Қарақат Нұржанқызы</span><br>
+            <span data-i18n="footer.subject">Предмет: АКТ («Информационно-коммуникационные технологии»)</span><br>
+            <span data-i18n="footer.uni">Вуз: «Нархоз университеті» КЕАҚ</span><br>
+            <span data-i18n="footer.spec">Специальность: Мейрамхана және мейманхана ісі</span>
+          </p>
+        </div>
+
+        <div>
+          <h3 data-i18n="footer.navTitle">Разделы сайта</h3>
+          <ul>
+            <li><a href="index.html" data-i18n="nav.home">Главная</a></li>
+            <li><a href="about.html" data-i18n="nav.about">О проекте</a></li>
+            <li><a href="tracker.html" data-i18n="nav.tracker">Трекер</a></li>
+            <li><a href="assistant.html" data-i18n="nav.assistant">AI-ассистент</a></li>
+            <li><a href="portfolio.html" data-i18n="nav.portfolio">Портфолио</a></li>
+            <li><a href="contact.html" data-i18n="nav.contact">Контакты</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 data-i18n="footer.linksTitle">Контакты и ресурсы</h3>
+          <ul>
+            <li>✉️ <a href="mailto:jonydeps3@gmail.com" data-config-href="email" data-config-text="email">jonydeps3@gmail.com</a></li>
+            <li>🌐 <a href="https://www.who.int/news-room/fact-sheets/detail/physical-activity" target="_blank" rel="noopener noreferrer" data-i18n="footer.whoLink">ВОЗ — рекомендации по физической активности</a></li>
+            <li>📄 <a href="https://sites.google.com/view/fitlife-narxoz-2026" target="_blank" rel="noopener noreferrer" data-config-href="sites" data-i18n="footer.sitesLink">Google Sites проекта</a></li>
+            <li>✈️ <a href="https://t.me/Fitlifeqwbot" target="_blank" rel="noopener noreferrer" data-config-href="telegram" data-i18n="footer.tgLink">Telegram-бот FitLife</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <span data-i18n="footer.copy">© 2026 FitLife — Қанат Аймен Айдосқызы, Сейтжан Қарақат Нұржанқызы.</span>
+        <span data-i18n="footer.disclaimer">Информация на сайте носит общий характер и не заменяет консультацию врача.</span>
+        <a class="btn btn--ghost btn--sm" href="#top" data-i18n="footer.backTop">Наверх ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" class="to-top" aria-label="Наверх" data-i18n-aria-label="a11y.toTop" data-i18n-title="a11y.toTop">↑</button>
+
+  <script src="js/config.js" defer></script>
+  <script src="js/i18n.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/agent.js" defer></script>
+  <script src="js/chatbot.js" defer></script>
+</body>
+</html>

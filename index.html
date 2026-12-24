@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="title.home">FitLife — ассистент по здоровью и фитнесу</title>
+  <meta name="description" content="FitLife — многостраничный веб-ассистент по здоровью и фитнесу: рекомендации ВОЗ, калькулятор ИМТ, трекер тренировок, AI-агент и чат-бот.">
+  <meta name="theme-color" content="#0f766e">
+  <meta property="og:title" content="FitLife — ассистент по здоровью и фитнесу">
+  <meta property="og:description" content="Трекер активности, калькулятор ИМТ, AI-агент и фитнес чат-бот.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/images/hero-fitness.svg">
+
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/theme-init.js"></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main" data-i18n="a11y.skip">Перейти к основному содержанию</a>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a class="logo" href="index.html">
+        <svg class="logo__mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <rect width="40" height="40" rx="12" fill="#0f766e"/>
+          <path d="M8 21h6l3-7 5 14 3.5-9 2.5 2H32" stroke="#ffffff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span>Fit<b>Life</b> <small class="logo__text-full muted" data-i18n="brand.tag">Здоровье и фитнес</small></span>
+      </a>
+
+      <nav class="nav" id="site-nav" aria-label="Основная навигация" data-i18n-aria-label="a11y.nav">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="index.html" data-i18n="nav.home">Главная</a></li>
+          <li><a class="nav__link" href="about.html" data-i18n="nav.about">О проекте</a></li>
+          <li><a class="nav__link" href="tracker.html" data-i18n="nav.tracker">Трекер</a></li>
+          <li><a class="nav__link" href="assistant.html" data-i18n="nav.assistant">AI-ассистент</a></li>
+          <li><a class="nav__link" href="portfolio.html" data-i18n="nav.portfolio">Портфолио</a></li>
+          <li><a class="nav__link" href="contact.html" data-i18n="nav.contact">Контакты</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__tools">
+        <div class="lang-switch" role="group" aria-label="Выбор языка" data-i18n-aria-label="a11y.langSwitch">
+          <button type="button" data-lang="kz" aria-pressed="false">KZ</button>
+          <button type="button" data-lang="ru" aria-pressed="true">RU</button>
+          <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <button type="button" class="icon-btn theme-toggle" aria-label="Переключить светлую или тёмную тему" data-i18n-aria-label="a11y.themeToggle" data-i18n-title="a11y.themeToggle">
+          <span class="icon-moon" aria-hidden="true">🌙</span>
+          <span class="icon-sun" aria-hidden="true">☀️</span>
+        </button>
+        <button type="button" class="icon-btn burger" aria-controls="site-nav" aria-expanded="false" aria-label="Открыть или закрыть меню" data-i18n-aria-label="a11y.menu">
+          <span class="burger__lines" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container hero__inner">
+        <div>
+          <span class="badge" data-i18n="home.hero.badge">Здоровье • Движение • Привычки</span>
+          <h1 data-i18n="home.hero.title">FitLife — цифровой ассистент по здоровью и фитнесу</h1>
+          <p class="hero__lead" data-i18n="home.hero.lead">
+            Интерактивный веб-помощник для формирования привычки регулярного движения: дневник тренировок, калькулятор ИМТ, AI-агент анализа недельной активности и тематический чат-бот.
+          </p>
+          <p class="hero__goal" data-i18n="home.hero.goal">
+            Цель сайта — объединить проверяемые рекомендации ВОЗ с наглядными цифровыми инструментами, чтобы помочь студентам отслеживать физическую активность без сложных приложений.
+          </p>
+          <div class="btn-row">
+            <a class="btn btn--primary" href="tracker.html" data-i18n="home.hero.ctaStart">Начать</a>
+            <a class="btn btn--outline" href="assistant.html" data-i18n="home.hero.ctaAsk">Спросить ассистента</a>
+          </div>
+          <div class="hero__facts">
+            <div>
+              <strong data-i18n="home.hero.f1Val">150–300 мин</strong>
+              <span data-i18n="home.hero.f1Txt">умеренной активности в неделю для взрослых (ВОЗ, 2020)</span>
+            </div>
+            <div>
+              <strong data-i18n="home.hero.f2Val">2+ дня</strong>
+              <span data-i18n="home.hero.f2Txt">силовых упражнений на основные группы мышц</span>
+            </div>
+            <div>
+              <strong data-i18n="home.hero.f3Val">3 языка</strong>
+              <span data-i18n="home.hero.f3Txt">интерфейс KZ / RU / EN и тёмная тема</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero__visual">
+          <img src="assets/images/hero-fitness.svg" width="520" height="420" alt="Иллюстрация FitLife — пульс, движение и трекер активности" data-i18n-alt="home.hero.alt">
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow" data-i18n="home.feat.eye">Разделы платформы</span>
+          <h2 data-i18n="home.feat.title">Все инструменты для активного образа жизни</h2>
+          <p data-i18n="home.feat.sub">Каждый модуль работает прямо в браузере, адаптирован под смартфон и не требует регистрации.</p>
+        </div>
+        <div class="grid grid--4">
+          <a class="card card--link" href="about.html">
+            <div class="card__icon" aria-hidden="true">📊</div>
+            <h3 data-i18n="home.feat.c1Title">Аналитика и данные ВОЗ</h3>
+            <p class="muted small" data-i18n="home.feat.c1Txt">Актуальность физической активности, проверенная мировая статистика и библиография в формате APA.</p>
+          </a>
+          <a class="card card--link" href="tracker.html">
+            <div class="card__icon" aria-hidden="true">🏃</div>
+            <h3 data-i18n="home.feat.c2Title">Трекер и калькулятор ИМТ</h3>
+            <p class="muted small" data-i18n="home.feat.c2Txt">Динамическая таблица с поиском, сортировкой, фильтром, экспортом в CSV и расчёт суточных калорий.</p>
+          </a>
+          <a class="card card--link" href="assistant.html">
+            <div class="card__icon" aria-hidden="true">🤖</div>
+            <h3 data-i18n="home.feat.c3Title">AI-агент и чат-бот</h3>
+            <p class="muted small" data-i18n="home.feat.c3Txt">Анализ показателей за 7 дней с графиком на Canvas, диалоговый помощник и окно Telegram-бота.</p>
+          </a>
+          <a class="card card--link" href="portfolio.html">
+            <div class="card__icon" aria-hidden="true">👩‍💻</div>
+            <h3 data-i18n="home.feat.c4Title">Портфолио авторов</h3>
+            <p class="muted small" data-i18n="home.feat.c4Txt">Образование, навыки, распределение ролей в команде и этапы создания веб-проекта.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt reveal" id="gallery">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow" data-i18n="home.gal.eye">ИИ-визуал</span>
+          <h2 data-i18n="home.gal.title">Галерея изображений, созданных ИИ</h2>
+          <p data-i18n="home.gal.sub">Нажмите на изображение, чтобы открыть его в полноэкранном режиме. Листать можно стрелками.</p>
+        </div>
+
+        <div class="gallery">
+          <figure class="gallery__item">
+            <button type="button" class="gallery__btn" data-full="assets/images/ai-gallery-1.jpg">
+              <img src="assets/images/ai-gallery-1.jpg" width="640" height="480" loading="lazy" alt="Утренняя пробежка — лёгкое кардио в парке" data-i18n-alt="home.gal.c1">
+            </button>
+            <figcaption data-i18n="home.gal.c1">Утренняя пробежка — лёгкое кардио в парке</figcaption>
+          </figure>
+
+          <figure class="gallery__item">
+            <button type="button" class="gallery__btn" data-full="assets/images/ai-gallery-2.jpg">
+              <img src="assets/images/ai-gallery-2.jpg" width="640" height="480" loading="lazy" alt="Йога и дыхание — баланс и гибкость" data-i18n-alt="home.gal.c2">
+            </button>
+            <figcaption data-i18n="home.gal.c2">Йога и дыхание — баланс и гибкость</figcaption>
+          </figure>
+
+          <figure class="gallery__item">
+            <button type="button" class="gallery__btn" data-full="assets/images/ai-gallery-3.jpg">
+              <img src="assets/images/ai-gallery-3.jpg" width="640" height="480" loading="lazy" alt="Силовая тренировка — работа с собственным весом и гантелями" data-i18n-alt="home.gal.c3">
+            </button>
+            <figcaption data-i18n="home.gal.c3">Силовая тренировка — работа с собственным весом и гантелями</figcaption>
+          </figure>
+
+          <figure class="gallery__item">
+            <button type="button" class="gallery__btn" data-full="assets/images/ai-gallery-4.jpg">
+              <img src="assets/images/ai-gallery-4.jpg" width="640" height="480" loading="lazy" alt="Водный баланс — гидратация во время занятий" data-i18n-alt="home.gal.c4">
+            </button>
+            <figcaption data-i18n="home.gal.c4">Водный баланс — гидратация во время занятий</figcaption>
+          </figure>
+
+          <figure class="gallery__item">
+            <button type="button" class="gallery__btn" data-full="assets/images/ai-gallery-5.jpg">
+              <img src="assets/images/ai-gallery-5.jpg" width="640" height="480" loading="lazy" alt="Велопрогулка — активный отдых на свежем воздухе" data-i18n-alt="home.gal.c5">
+            </button>
+            <figcaption data-i18n="home.gal.c5">Велопрогулка — активный отдых на свежем воздухе</figcaption>
+          </figure>
+
+          <figure class="gallery__item">
+            <button type="button" class="gallery__btn" data-full="assets/images/ai-gallery-6.jpg">
+              <img src="assets/images/ai-gallery-6.jpg" width="640" height="480" loading="lazy" alt="Здоровый сон — восстановление после нагрузок" data-i18n-alt="home.gal.c6">
+            </button>
+            <figcaption data-i18n="home.gal.c6">Здоровый сон — восстановление после нагрузок</figcaption>
+          </figure>
+
+          <figure class="gallery__item">
+            <button type="button" class="gallery__btn" data-full="assets/images/ai-gallery-7.jpg">
+              <img src="assets/images/ai-gallery-7.jpg" width="640" height="480" loading="lazy" alt="Плавание — щадящая нагрузка для всего тела" data-i18n-alt="home.gal.c7">
+            </button>
+            <figcaption data-i18n="home.gal.c7">Плавание — щадящая нагрузка для всего тела</figcaption>
+          </figure>
+
+          <figure class="gallery__item">
+            <button type="button" class="gallery__btn" data-full="assets/images/ai-gallery-8.jpg">
+              <img src="assets/images/ai-gallery-8.jpg" width="640" height="480" loading="lazy" alt="Умный трекер — контроль ежедневных шагов" data-i18n-alt="home.gal.c8">
+            </button>
+            <figcaption data-i18n="home.gal.c8">Умный трекер — контроль ежедневных шагов</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <dialog class="lightbox" id="lightbox" aria-label="Просмотр изображения">
+      <button type="button" class="lightbox__close" aria-label="Закрыть" data-i18n-aria-label="home.gal.close">✕</button>
+      <button type="button" class="lightbox__nav lightbox__nav--prev" aria-label="Предыдущее изображение" data-i18n-aria-label="home.gal.prev">‹</button>
+      <figure class="lightbox__figure">
+        <img class="lightbox__img" src="assets/images/ai-gallery-1.jpg" alt="">
+        <figcaption class="lightbox__caption"></figcaption>
+      </figure>
+      <button type="button" class="lightbox__nav lightbox__nav--next" aria-label="Следующее изображение" data-i18n-aria-label="home.gal.next">›</button>
+    </dialog>
+
+    <section class="section reveal" id="multimedia">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow" data-i18n="home.media.eye">AI-мультимедиа</span>
+          <h2 data-i18n="home.media.title">AI-видео аватар и AI-музыка для тренировки</h2>
+          <p data-i18n="home.media.sub">Видео и звук не запускаются автоматически — пользователь сам включает и останавливает воспроизведение.</p>
+        </div>
+
+        <div class="grid grid--2">
+          <article class="card media-card">
+            <h3 data-i18n="home.video.title">AI-аватар: виртуальный гид FitLife</h3>
+            <p class="muted small" data-i18n="home.video.desc">Приветственный видеоролик ИИ-ведущей о назначении платформы и правилах безопасной разминки.</p>
+            <video controls preload="metadata" poster="assets/images/video-poster.jpg" data-fallback="video-fallback">
+              <source src="assets/video/ai-avatar.mp4" type="video/mp4">
+              <track kind="captions" src="assets/video/subtitles-ru.vtt" srclang="ru" label="Русский">
+              <track kind="captions" src="assets/video/subtitles-kz.vtt" srclang="kk" label="Қазақша">
+              <track kind="captions" src="assets/video/subtitles-en.vtt" srclang="en" label="English">
+            </video>
+            <div class="notice media-fallback" id="video-fallback" hidden>
+              <span class="notice__icon" aria-hidden="true">🎬</span>
+              <span data-i18n="home.video.fallback">Не удалось загрузить видео. Попробуйте обновить страницу.</span>
+            </div>
+          </article>
+
+          <article class="card media-card">
+            <h3 data-i18n="home.audio.title">AI-аудио: фоновая музыка для разминки</h3>
+            <p class="muted small" data-i18n="home.audio.desc">Ритмичный фоновый трек для разминки и растяжки. Включается и останавливается вручную.</p>
+            <img src="assets/images/audio-cover.svg" width="640" height="240" loading="lazy" alt="Обложка трека FitLife Mint Pulse" style="border-radius:10px; margin-bottom:12px;">
+            <audio controls preload="metadata" data-fallback="audio-fallback">
+              <source src="assets/audio/workout-beat.m4a" type="audio/mp4">
+            </audio>
+            <div class="notice media-fallback" id="audio-fallback" hidden>
+              <span class="notice__icon" aria-hidden="true">🎵</span>
+              <span data-i18n="home.audio.fallback">Ваш браузер не поддерживает аудио или файл не найден.</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <h3>FitLife</h3>
+          <p class="muted small" data-i18n="footer.desc">FitLife — цифровой ассистент по здоровью и фитнесу: трекер тренировок, калькулятор ИМТ, AI-агент и чат-бот.</p>
+          <p class="small">
+            <strong data-i18n="footer.authorsLabel">Авторы:</strong>
+            <span data-i18n="footer.authorsNames">Қанат Аймен Айдосқызы, Сейтжан Қарақат Нұржанқызы</span><br>
+            <span data-i18n="footer.subject">Предмет: АКТ («Информационно-коммуникационные технологии»)</span><br>
+            <span data-i18n="footer.uni">Вуз: «Нархоз университеті» КЕАҚ</span><br>
+            <span data-i18n="footer.spec">Специальность: Мейрамхана және мейманхана ісі</span>
+          </p>
+        </div>
+
+        <div>
+          <h3 data-i18n="footer.navTitle">Разделы сайта</h3>
+          <ul>
+            <li><a href="index.html" data-i18n="nav.home">Главная</a></li>
+            <li><a href="about.html" data-i18n="nav.about">О проекте</a></li>
+            <li><a href="tracker.html" data-i18n="nav.tracker">Трекер</a></li>
+            <li><a href="assistant.html" data-i18n="nav.assistant">AI-ассистент</a></li>
+            <li><a href="portfolio.html" data-i18n="nav.portfolio">Портфолио</a></li>
+            <li><a href="contact.html" data-i18n="nav.contact">Контакты</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 data-i18n="footer.linksTitle">Контакты и ресурсы</h3>
+          <ul>
+            <li>✉️ <a href="mailto:jonydeps3@gmail.com" data-config-href="email" data-config-text="email">jonydeps3@gmail.com</a></li>
+            <li>🌐 <a href="https://www.who.int/news-room/fact-sheets/detail/physical-activity" target="_blank" rel="noopener noreferrer" data-i18n="footer.whoLink">ВОЗ — рекомендации по физической активности</a></li>
+            <li>📄 <a href="https://sites.google.com/view/fitlife-narxoz-2026" target="_blank" rel="noopener noreferrer" data-config-href="sites" data-i18n="footer.sitesLink">Google Sites проекта</a></li>
+            <li>✈️ <a href="https://t.me/Fitlifeqwbot" target="_blank" rel="noopener noreferrer" data-config-href="telegram" data-i18n="footer.tgLink">Telegram-бот FitLife</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <span data-i18n="footer.copy">© 2026 FitLife — Қанат Аймен Айдосқызы, Сейтжан Қарақат Нұржанқызы.</span>
+        <span data-i18n="footer.disclaimer">Информация на сайте носит общий характер и не заменяет консультацию врача.</span>
+        <a class="btn btn--ghost btn--sm" href="#top" data-i18n="footer.backTop">Наверх ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" class="to-top" aria-label="Наверх" data-i18n-aria-label="a11y.toTop" data-i18n-title="a11y.toTop">↑</button>
+
+  <script src="js/config.js" defer></script>
+  <script src="js/i18n.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

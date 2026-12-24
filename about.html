@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="title.about">О проекте и аналитика ВОЗ — FitLife</title>
+  <meta name="description" content="Аналитический обзор физической активности по официальным данным ВОЗ (2020, 2024), таблица рекомендаций по возрастам и список источников в формате APA.">
+  <meta name="theme-color" content="#0f766e">
+  <meta property="og:title" content="О проекте и аналитика ВОЗ — FitLife">
+  <meta property="og:description" content="Мировая статистика ВОЗ по физической активности, рекомендации и библиография APA 7.">
+  <meta property="og:type" content="article">
+  <meta property="og:image" content="assets/images/hero-fitness.svg">
+
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/theme-init.js"></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main" data-i18n="a11y.skip">Перейти к основному содержанию</a>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a class="logo" href="index.html">
+        <svg class="logo__mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <rect width="40" height="40" rx="12" fill="#0f766e"/>
+          <path d="M8 21h6l3-7 5 14 3.5-9 2.5 2H32" stroke="#ffffff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span>Fit<b>Life</b> <small class="logo__text-full muted" data-i18n="brand.tag">Здоровье и фитнес</small></span>
+      </a>
+
+      <nav class="nav" id="site-nav" aria-label="Основная навигация" data-i18n-aria-label="a11y.nav">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="index.html" data-i18n="nav.home">Главная</a></li>
+          <li><a class="nav__link" href="about.html" data-i18n="nav.about">О проекте</a></li>
+          <li><a class="nav__link" href="tracker.html" data-i18n="nav.tracker">Трекер</a></li>
+          <li><a class="nav__link" href="assistant.html" data-i18n="nav.assistant">AI-ассистент</a></li>
+          <li><a class="nav__link" href="portfolio.html" data-i18n="nav.portfolio">Портфолио</a></li>
+          <li><a class="nav__link" href="contact.html" data-i18n="nav.contact">Контакты</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__tools">
+        <div class="lang-switch" role="group" aria-label="Выбор языка" data-i18n-aria-label="a11y.langSwitch">
+          <button type="button" data-lang="kz" aria-pressed="false">KZ</button>
+          <button type="button" data-lang="ru" aria-pressed="true">RU</button>
+          <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <button type="button" class="icon-btn theme-toggle" aria-label="Переключить светлую или тёмную тему" data-i18n-aria-label="a11y.themeToggle" data-i18n-title="a11y.themeToggle">
+          <span class="icon-moon" aria-hidden="true">🌙</span>
+          <span class="icon-sun" aria-hidden="true">☀️</span>
+        </button>
+        <button type="button" class="icon-btn burger" aria-controls="site-nav" aria-expanded="false" aria-label="Открыть или закрыть меню" data-i18n-aria-label="a11y.menu">
+          <span class="burger__lines" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow" data-i18n="about.hero.eye">Аналитический раздел</span>
+        <h1 data-i18n="about.hero.title">Актуальность физической активности и рекомендации ВОЗ</h1>
+        <p data-i18n="about.hero.sub">Обзор глобальных тенденций, официальных норм Всемирной организации здравоохранения и роли цифровых ассистентов.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <article class="article">
+          <h2 data-i18n="about.s1.title">1. Актуальность темы</h2>
+          <p data-i18n="about.s1.p1">
+            Современный учебный и рабочий ритм связан с длительным сидением за компьютером и смартфоном, а также снижением доли пеших перемещений. По данным Всемирной организации здравоохранения, регулярная физическая активность помогает снижать риск неинфекционных заболеваний (сердечно-сосудистых заболеваний, диабета 2-го типа), поддерживает здоровье опорно-двигательного аппарата, улучшает качество сна и когнитивную работоспособность (World Health Organization [WHO], 2020).
+          </p>
+          <p data-i18n="about.s1.p2">
+            Для студентов направления «Ресторанное и гостиничное дело» культура здоровья особенно актуальна: работа в индустрии гостеприимства требует высокой выносливости, стрессоустойчивости и умения грамотно восстанавливаться.
+          </p>
+
+          <h2 data-i18n="about.stats.title">2. Мировая статистика (ВОЗ, 2024)</h2>
+        </article>
+
+        <div class="stat-grid reveal">
+          <div class="stat">
+            <div class="stat__value" data-i18n="about.stat1.val">31%</div>
+            <div class="stat__label" data-i18n="about.stat1.lbl">взрослых в мире (~1,8 млрд человек) не достигают рекомендуемого уровня активности</div>
+            <div class="stat__src" data-i18n="about.stat1.src">Источник: Strain et al. (2024); WHO (2024)</div>
+          </div>
+          <div class="stat">
+            <div class="stat__value" data-i18n="about.stat2.val">34% / 29%</div>
+            <div class="stat__label" data-i18n="about.stat2.lbl">доля недостаточной активности среди женщин (34%) выше, чем среди мужчин (29%)</div>
+            <div class="stat__src" data-i18n="about.stat2.src">Источник: Strain et al. (2024)</div>
+          </div>
+          <div class="stat">
+            <div class="stat__value" data-i18n="about.stat3.val">&gt;80%</div>
+            <div class="stat__label" data-i18n="about.stat3.lbl">подростков 11–17 лет в мире двигаются меньше рекомендуемых 60 минут в день</div>
+            <div class="stat__src" data-i18n="about.stat3.src">Источник: WHO (2024)</div>
+          </div>
+          <div class="stat">
+            <div class="stat__value" data-i18n="about.stat4.val">−15%</div>
+            <div class="stat__label" data-i18n="about.stat4.lbl">глобальная цель ВОЗ по относительному снижению распространённости гиподинамии к 2030 году</div>
+            <div class="stat__src" data-i18n="about.stat4.src">Источник: WHO (2020, 2024)</div>
+          </div>
+        </div>
+
+        <div class="card reveal" style="margin: 24px 0 36px;">
+          <h3 data-i18n="about.bars.title">Динамика недостаточной физической активности среди взрослых в мире (2000–2030)</h3>
+          <div class="bars">
+            <div class="bar">
+              <span data-i18n="about.bars.b1">2000 год</span>
+              <div class="bar__track"><div class="bar__fill" style="width: 23.4%;"></div></div>
+              <strong>23.4%</strong>
+            </div>
+            <div class="bar">
+              <span data-i18n="about.bars.b2">2010 год</span>
+              <div class="bar__track"><div class="bar__fill" style="width: 26.4%;"></div></div>
+              <strong>26.4%</strong>
+            </div>
+            <div class="bar">
+              <span data-i18n="about.bars.b3">2022 год</span>
+              <div class="bar__track"><div class="bar__fill" style="width: 31.3%;"></div></div>
+              <strong>31.3%</strong>
+            </div>
+            <div class="bar">
+              <span data-i18n="about.bars.b4">2030 (прогноз)</span>
+              <div class="bar__track"><div class="bar__fill bar__fill--proj" style="width: 34.7%;"></div></div>
+              <strong>~34.7%</strong>
+            </div>
+          </div>
+          <p class="muted small" style="margin:0;" data-i18n="about.bars.note">
+            Примечание: оценки за 2000–2022 гг. и прогноз на 2030 г. (~35% при сохранении текущего тренда) приведены по исследованию ВОЗ и соавторов в The Lancet Global Health (Strain et al., 2024).
+          </p>
+        </div>
+
+        <article class="article">
+          <h2 data-i18n="about.s2.title">3. Рекомендации ВОЗ по физической активности (2020)</h2>
+        </article>
+        <div class="data-table-wrap reveal" style="margin-bottom: 36px;">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th scope="col" data-i18n="about.tbl.g">Возрастная группа</th>
+                <th scope="col" data-i18n="about.tbl.aer">Аэробная нагрузка</th>
+                <th scope="col" data-i18n="about.tbl.str">Силовая нагрузка и баланс</th>
+                <th scope="col" data-i18n="about.tbl.sed">Сидячее время</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong data-i18n="about.tbl.r1g">Дети и подростки (5–17 лет)</strong></td>
+                <td data-i18n="about.tbl.r1a">В среднем не менее 60 минут в день умеренной или интенсивной активности</td>
+                <td data-i18n="about.tbl.r1s">Интенсивная аэробная нагрузка и укрепление мышц и костей не реже 3 дней в неделю</td>
+                <td data-i18n="about.tbl.r1d">Ограничивать время перед экранами в часы досуга</td>
+              </tr>
+              <tr>
+                <td><strong data-i18n="about.tbl.r2g">Взрослые (18–64 года)</strong></td>
+                <td data-i18n="about.tbl.r2a">150–300 мин умеренной ИЛИ 75–150 мин интенсивной активности в неделю</td>
+                <td data-i18n="about.tbl.r2s">Силовые упражнения на все основные группы мышц 2 и более дней в неделю</td>
+                <td data-i18n="about.tbl.r2d">Заменять длительное сидение движением любой, даже лёгкой интенсивности</td>
+              </tr>
+              <tr>
+                <td><strong data-i18n="about.tbl.r3g">Пожилые люди (65+ лет)</strong></td>
+                <td data-i18n="about.tbl.r3a">150–300 мин умеренной ИЛИ 75–150 мин интенсивной активности в неделю</td>
+                <td data-i18n="about.tbl.r3s">Упражнения на равновесие, координацию и силу 3 и более дней в неделю (профилактика падений)</td>
+                <td data-i18n="about.tbl.r3d">Сокращать малоподвижное время с учётом индивидуальных возможностей</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <article class="article reveal">
+          <h2 data-i18n="about.s3.title">4. Выводы</h2>
+          <p data-i18n="about.s3.p1">
+            Глобальная статистика показывает рост доли малоподвижного взрослого населения с ~26% в 2010 году до 31% в 2022 году. При этом руководство ВОЗ подчёркивает ключевой принцип: любая физическая активность лучше, чем её отсутствие, а начинать следует с небольших регулярных нагрузок, постепенно увеличивая их длительность.
+          </p>
+          <p data-i18n="about.s3.p2">
+            Именно поэтому цифровые помощники и простые веб-трекеры востребованы в повседневной жизни: визуализация прогресса, учёт минут активности и быстрые справочные подсказки помогают удерживать мотивацию без перегрузки сложной терминологией.
+          </p>
+
+          <h2 data-i18n="about.apa.title">5. Список источников (формат APA 7-го издания)</h2>
+          <ul class="sources">
+            <li>
+              Bull, F. C., Al-Ansari, S. S., Biddle, S., Borodulin, K., Buman, M. P., Cardon, G., Carty, C., Chaput, J.-P., Chastin, S., Chou, R., Dempsey, P. C., DiPietro, L., Ekelund, U., Firth, J., Friedenreich, C. M., Garcia, L., Gichu, M., Jago, R., Katzmarzyk, P. T., … Willumsen, J. F. (2020). World Health Organization 2020 guidelines on physical activity and sedentary behaviour. <em>British Journal of Sports Medicine</em>, <em>54</em>(24), 1451–1462.
+              <a href="https://doi.org/10.1136/bjsports-2020-102955" target="_blank" rel="noopener noreferrer">https://doi.org/10.1136/bjsports-2020-102955</a>
+            </li>
+            <li>
+              Strain, T., Flaxman, S., Guthold, R., Semenova, E., Cowan, M., Riley, L. M., Bull, F. C., &amp; Stevens, G. A. (2024). National, regional, and global trends in insufficient physical activity among adults from 2000 to 2022: A pooled analysis of 507 population-based surveys with 5.7 million participants. <em>The Lancet Global Health</em>, <em>12</em>(8), e1232–e1243.
+              <a href="https://doi.org/10.1016/S2214-109X(24)00150-5" target="_blank" rel="noopener noreferrer">https://doi.org/10.1016/S2214-109X(24)00150-5</a>
+            </li>
+            <li>
+              World Health Organization. (2020). <em>WHO guidelines on physical activity and sedentary behaviour</em>. World Health Organization.
+              <a href="https://www.who.int/publications/i/item/9789240015128" target="_blank" rel="noopener noreferrer">https://www.who.int/publications/i/item/9789240015128</a>
+            </li>
+            <li>
+              World Health Organization. (2024, June 26). <em>Physical activity</em> [Fact sheet].
+              <a href="https://www.who.int/news-room/fact-sheets/detail/physical-activity" target="_blank" rel="noopener noreferrer">https://www.who.int/news-room/fact-sheets/detail/physical-activity</a>
+            </li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section--alt reveal">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow" data-i18n="about.slides.eye">Дополнительные ресурсы</span>
+          <h2 data-i18n="about.slides.title">Страница проекта и официальные материалы ВОЗ</h2>
+          <p data-i18n="about.slides.sub">Сопутствующая страница проекта в Google Sites и первоисточники Всемирной организации здравоохранения.</p>
+        </div>
+
+        <div class="embed embed--16x9" data-embed="slides" data-embed-title="embed.slides.title" style="margin-bottom: 24px;" hidden></div>
+
+        <div class="card">
+          <h3 data-i18n="about.sites.cardTitle">Проект в Google Sites и ресурс ВОЗ</h3>
+          <p class="muted" data-i18n="about.sites.cardTxt">Дополнительные материалы — на странице проекта в Google Sites, полные рекомендации — на официальном сайте ВОЗ.</p>
+          <div class="btn-row">
+            <a class="btn btn--primary" href="https://sites.google.com/view/fitlife-narxoz-2026" target="_blank" rel="noopener noreferrer" data-config-href="sites" data-i18n="about.sites.btnSites">Открыть Google Sites проекта ↗</a>
+            <a class="btn btn--outline" href="https://www.who.int/news-room/fact-sheets/detail/physical-activity" target="_blank" rel="noopener noreferrer" data-i18n="about.sites.btnWho">Официальный сайт ВОЗ ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <h3>FitLife</h3>
+          <p class="muted small" data-i18n="footer.desc">FitLife — цифровой ассистент по здоровью и фитнесу: трекер тренировок, калькулятор ИМТ, AI-агент и чат-бот.</p>
+          <p class="small">
+            <strong data-i18n="footer.authorsLabel">Авторы:</strong>
+            <span data-i18n="footer.authorsNames">Қанат Аймен Айдосқызы, Сейтжан Қарақат Нұржанқызы</span><br>
+            <span data-i18n="footer.subject">Предмет: АКТ («Информационно-коммуникационные технологии»)</span><br>
+            <span data-i18n="footer.uni">Вуз: «Нархоз университеті» КЕАҚ</span><br>
+            <span data-i18n="footer.spec">Специальность: Мейрамхана және мейманхана ісі</span>
+          </p>
+        </div>
+
+        <div>
+          <h3 data-i18n="footer.navTitle">Разделы сайта</h3>
+          <ul>
+            <li><a href="index.html" data-i18n="nav.home">Главная</a></li>
+            <li><a href="about.html" data-i18n="nav.about">О проекте</a></li>
+            <li><a href="tracker.html" data-i18n="nav.tracker">Трекер</a></li>
+            <li><a href="assistant.html" data-i18n="nav.assistant">AI-ассистент</a></li>
+            <li><a href="portfolio.html" data-i18n="nav.portfolio">Портфолио</a></li>
+            <li><a href="contact.html" data-i18n="nav.contact">Контакты</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 data-i18n="footer.linksTitle">Контакты и ресурсы</h3>
+          <ul>
+            <li>✉️ <a href="mailto:jonydeps3@gmail.com" data-config-href="email" data-config-text="email">jonydeps3@gmail.com</a></li>
+            <li>🌐 <a href="https://www.who.int/news-room/fact-sheets/detail/physical-activity" target="_blank" rel="noopener noreferrer" data-i18n="footer.whoLink">ВОЗ — рекомендации по физической активности</a></li>
+            <li>📄 <a href="https://sites.google.com/view/fitlife-narxoz-2026" target="_blank" rel="noopener noreferrer" data-config-href="sites" data-i18n="footer.sitesLink">Google Sites проекта</a></li>
+            <li>✈️ <a href="https://t.me/Fitlifeqwbot" target="_blank" rel="noopener noreferrer" data-config-href="telegram" data-i18n="footer.tgLink">Telegram-бот FitLife</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <span data-i18n="footer.copy">© 2026 FitLife — Қанат Аймен Айдосқызы, Сейтжан Қарақат Нұржанқызы.</span>
+        <span data-i18n="footer.disclaimer">Информация на сайте носит общий характер и не заменяет консультацию врача.</span>
+        <a class="btn btn--ghost btn--sm" href="#top" data-i18n="footer.backTop">Наверх ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" class="to-top" aria-label="Наверх" data-i18n-aria-label="a11y.toTop" data-i18n-title="a11y.toTop">↑</button>
+
+  <script src="js/config.js" defer></script>
+  <script src="js/i18n.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
